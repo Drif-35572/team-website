@@ -296,13 +296,21 @@ a:focus-visible {
   border-color: var(--forge-green);
 }
 
+.sponsor-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 180px;
+  object-fit: contain;
+}
+
 .sponsor-card {
   min-height: 120px;
   display: grid;
   place-items: center;
   padding: 1rem;
   background: var(--paper);
-  border: 1px dashed var(--copper);
+  border: 1px solid var(--line);
   color: var(--copper);
   font: 700 1.4rem "Barlow Condensed", Arial, sans-serif;
 }
