@@ -291,9 +291,14 @@ a:focus-visible {
 
 .grid-card { margin-top: 1.5rem; }
 
-.dark-button {
+.button.secondary.dark-button {
   color: var(--forge-green);
   border-color: var(--forge-green);
+}
+
+.button.secondary.dark-button:hover {
+  color: var(--ink);
+  border-color: var(--ember);
 }
 
 .sponsor-card img {
