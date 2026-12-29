@@ -1,24 +1,22 @@
-# Forge Classic mock website
+# The Glowing Brine Forge
 
-A local, static mock website for Glowing Brine Forge / FIRST Tech Challenge Team 35572.
+The website for The Glowing Brine Forge, FIRST Tech Challenge Team 35572, from Midland, Michigan.
 
-## Preview
-
-Open `index.html` in a browser. The requested tabs are implemented as accessible tabs:
+## Pages
 
 - Home
 - About Us
 - Quick Links
-- Games
+- Games (The Valley of Glowing Brine, Rookie Robot Bootcamp V2)
 - Contact Us
 - Sponsors
 - Open Source Library
 
-The game is included at `games/valley-of-glowing-brine/index.html` for local preview.
+## Run locally
+
+Open `index.html` in a browser. Each tab is a section of the same page.
 
 ## Style
-
-Forge Classic uses the supplied Glowing Brine Forge brand guide:
 
 - Forge Green `#2A513D`
 - Deep Navy `#1C2637`
@@ -29,13 +27,6 @@ Forge Classic uses the supplied Glowing Brine Forge brand guide:
 - Barlow Condensed for headings and navigation
 - Barlow for body text, with Arial fallback
 
-## Assumptions
+## Contact
 
-- Team 35572 is an FTC team; no school, location, mentor, or season details were invented.
-- Contact email addresses use `example.com` and must be replaced.
-- Sponsor names and logos are placeholders and require approval.
-- The website is a single-page tab mock with no backend.
-- Google Fonts are loaded externally; Arial is the fallback.
-- Nothing has been published to GitHub or any other host.
-
-See `SOURCES.md` for inspiration sources.
+ftc35572@gmail.com

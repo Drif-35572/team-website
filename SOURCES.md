@@ -1,6 +1,6 @@
 # Inspiration sources
 
-The mock uses these sites for general structure and content ideas only. No text, logos, or visual assets were copied from them.
+The site uses these sites for general structure and content ideas only. No text, logos, or visual assets were copied from them.
 
 - **Team 254 — The Cheesy Poofs** — https://www.team254.com/  
   Inspiration for a clear hero, team introduction, robot highlights, and sponsor callout.
@@ -16,9 +16,3 @@ The mock uses these sites for general structure and content ideas only. No text,
 
 - **The Blue Alliance** — https://www.thebluealliance.com/  
   Inspiration for linking to open-source FIRST community resources.
-
-## Brand assets
-
-Colors, fonts, and logo files come from the local Glowing Brine Forge brand kit:
-
-`C:\Users\35572 2\Downloads\DeCoCAD - FTC Project\branding\Glowing-Brine-Forge-Brand-Guide.pdf`
