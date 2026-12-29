@@ -1,0 +1,346 @@
+:root {
+  --forge-green: #2A513D;
+  --deep-navy: #1C2637;
+  --copper: #946A49;
+  --ember: #F08A38;
+  --parchment: #EBDAB8;
+  --ink: #0D110E;
+  --paper: #F6EEDB;
+  --line: #CDBF9F;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--parchment);
+  color: var(--ink);
+  font: 400 1.05rem/1.55 Barlow, Arial, sans-serif;
+}
+
+h1, h2, h3, .tab, .button, .eyebrow, .brand-tag {
+  font-family: "Barlow Condensed", Arial, sans-serif;
+}
+
+h1, h2, h3 { line-height: 1.05; }
+
+a { color: var(--forge-green); }
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: .75rem 1rem;
+  background: var(--ember);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.skip-link:focus { left: 1rem; top: 1rem; }
+
+.site-header {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand { display: block; }
+
+.brand-lockup {
+  display: block;
+  width: min(390px, 62vw);
+  height: auto;
+}
+
+.brand-tag {
+  color: var(--forge-green);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  white-space: nowrap;
+}
+
+.tab-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--forge-green);
+  box-shadow: 0 3px 0 var(--copper);
+}
+
+.tab-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  overflow-x: auto;
+}
+
+.tab {
+  appearance: none;
+  border: 0;
+  border-bottom: 4px solid transparent;
+  background: transparent;
+  color: var(--parchment);
+  padding: 1rem 1.1rem;
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: .025em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tab:hover { background: #356A4F; }
+
+.tab[aria-selected="true"] {
+  background: #234634;
+  border-bottom-color: var(--ember);
+}
+
+.tab:focus-visible {
+  outline: 3px solid var(--ember);
+  outline-offset: -3px;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.panel[hidden] { display: none; }
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 2rem;
+  align-items: center;
+  padding: 2.5rem;
+  background: var(--forge-green);
+  color: var(--parchment);
+  border: 2px solid var(--copper);
+}
+
+.hero h1 {
+  margin: .5rem 0 1rem;
+  color: var(--parchment);
+  font-size: clamp(2.8rem, 6vw, 5.2rem);
+}
+
+.hero h1 span { color: var(--ember); }
+
+.hero p { max-width: 42rem; }
+
+.hero-badge {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  justify-self: center;
+  filter: drop-shadow(0 8px 12px rgb(0 0 0 / 25%));
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--copper);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.hero .eyebrow { color: var(--parchment); }
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.5rem;
+}
+
+.button {
+  display: inline-block;
+  padding: .75rem 1.1rem;
+  border: 2px solid var(--forge-green);
+  background: var(--forge-green);
+  color: var(--parchment);
+  font-size: 1.08rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button.secondary {
+  background: transparent;
+  color: var(--parchment);
+  border-color: var(--parchment);
+}
+
+.button:hover {
+  background: var(--ember);
+  border-color: var(--ember);
+  color: var(--ink);
+}
+
+.button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--ember);
+  outline-offset: 3px;
+}
+
+.home-grid,
+.card-grid,
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  padding: 1.25rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--forge-green);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: var(--forge-green);
+  font-size: 1.8rem;
+}
+
+.card p:last-child { margin-bottom: 0; }
+
+.section-heading { margin-bottom: 1.5rem; }
+
+.section-heading h1 {
+  margin: .25rem 0 0;
+  color: var(--forge-green);
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.note {
+  margin-top: 1.5rem;
+  padding: .8rem 1rem;
+  background: #FDF3E6;
+  border-left: 4px solid var(--ember);
+}
+
+.link-list {
+  display: grid;
+  gap: .75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link-list a {
+  display: block;
+  padding: 1rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--forge-green);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.link-list a:hover { border-color: var(--ember); }
+
+.game-feature {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 2rem;
+  background: var(--deep-navy);
+  color: var(--parchment);
+  border: 2px solid var(--copper);
+}
+
+.game-feature h2 {
+  margin: .25rem 0 1rem;
+  color: var(--parchment);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+.game-feature .eyebrow { color: var(--ember); }
+
+.game-feature .button {
+  border-color: var(--parchment);
+}
+
+.game-emblem {
+  width: 140px;
+  height: auto;
+}
+
+.grid-card { margin-top: 1.5rem; }
+
+.dark-button {
+  color: var(--forge-green);
+  border-color: var(--forge-green);
+}
+
+.sponsor-card {
+  min-height: 120px;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: var(--paper);
+  border: 1px dashed var(--copper);
+  color: var(--copper);
+  font: 700 1.4rem "Barlow Condensed", Arial, sans-serif;
+}
+
+.site-footer {
+  padding: 1.5rem;
+  background: var(--deep-navy);
+  color: var(--parchment);
+  text-align: center;
+}
+
+.site-footer p { margin: .25rem 0; }
+
+@media (max-width: 800px) {
+  .header-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .brand-lockup { width: min(360px, 85vw); }
+
+  .hero,
+  .game-feature,
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .hero { padding: 1.5rem; }
+
+  .hero-badge { max-width: 240px; }
+
+  .home-grid,
+  .card-grid,
+  .sponsor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .game-emblem { width: 100px; }
+
+  .tab { padding: .85rem .9rem; }
+}

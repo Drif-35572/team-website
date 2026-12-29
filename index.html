@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mock website for Glowing Brine Forge, FIRST Tech Challenge Team 35572.">
+  <title>Glowing Brine Forge | Team 35572</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" data-tab-link="home" aria-label="Glowing Brine Forge home">
+        <img class="brand-lockup" src="assets/header-lockup.png" alt="The Glowing Brine Forge — Team 35572">
+      </a>
+      <span class="brand-tag">FTC · TEAM 35572</span>
+    </div>
+  </header>
+
+  <nav class="tab-bar" aria-label="Main navigation">
+    <div class="tab-list" role="tablist" aria-label="Website sections">
+      <button class="tab" id="tab-home" role="tab" aria-selected="true" aria-controls="panel-home" data-tab="home">Home</button>
+      <button class="tab" id="tab-about" role="tab" aria-selected="false" aria-controls="panel-about" data-tab="about" tabindex="-1">About Us</button>
+      <button class="tab" id="tab-quick-links" role="tab" aria-selected="false" aria-controls="panel-quick-links" data-tab="quick-links" tabindex="-1">Quick Links</button>
+      <button class="tab" id="tab-games" role="tab" aria-selected="false" aria-controls="panel-games" data-tab="games" tabindex="-1">Games</button>
+      <button class="tab" id="tab-contact" role="tab" aria-selected="false" aria-controls="panel-contact" data-tab="contact" tabindex="-1">Contact Us</button>
+      <button class="tab" id="tab-sponsors" role="tab" aria-selected="false" aria-controls="panel-sponsors" data-tab="sponsors" tabindex="-1">Sponsors</button>
+      <button class="tab" id="tab-open-source" role="tab" aria-selected="false" aria-controls="panel-open-source" data-tab="open-source" tabindex="-1">Open Source Library</button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home" data-panel="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">FIRST TECH CHALLENGE · TEAM 35572</p>
+          <h1>Forge your next<br><span>big idea.</span></h1>
+          <p>Robotics, games, and open-source projects from the Glowing Brine Forge.</p>
+          <div class="actions">
+            <a class="button" href="#games" data-tab-link="games">Explore games</a>
+            <a class="button secondary" href="#about" data-tab-link="about">About the team</a>
+          </div>
+        </div>
+        <img class="hero-badge" src="assets/badge-full-color.png" alt="Glowing Brine Forge team badge">
+      </div>
+
+      <div class="home-grid">
+        <article class="card">
+          <h2>Build</h2>
+          <p>Student-designed robots and engineering projects.</p>
+        </article>
+        <article class="card">
+          <h2>Play</h2>
+          <p>Browser games made by the team.</p>
+        </article>
+        <article class="card">
+          <h2>Share</h2>
+          <p>Open-source tools and resources for the FIRST community.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" data-panel="about" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">ABOUT US</p>
+        <h1>Student-built. Community-supported.</h1>
+      </div>
+      <div class="two-col">
+        <article class="card">
+          <h2>Who we are</h2>
+          <p>Team 35572 is a FIRST Tech Challenge robotics team. This mock uses placeholder team information until an approved bio is added.</p>
+        </article>
+        <article class="card">
+          <h2>What we value</h2>
+          <ul>
+            <li>Learning by building</li>
+            <li>Gracious professionalism</li>
+            <li>Sharing what we make</li>
+          </ul>
+        </article>
+      </div>
+      <p class="note">Mock content: replace this section with the team’s approved biography, school or organization details, and season information.</p>
+    </section>
+
+    <section class="panel" id="panel-quick-links" role="tabpanel" aria-labelledby="tab-quick-links" data-panel="quick-links" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">QUICK LINKS</p>
+        <h1>Useful places to start.</h1>
+      </div>
+      <ul class="link-list">
+        <li><a href="https://www.firstinspires.org/programs/ftc" target="_blank" rel="noopener">FIRST Tech Challenge — program information</a></li>
+        <li><a href="https://www.firstinspires.org/resources/library" target="_blank" rel="noopener">FIRST Resource Library — game and season materials</a></li>
+        <li><a href="https://www.thebluealliance.com/" target="_blank" rel="noopener">The Blue Alliance — scouting and team data</a></li>
+        <li><a href="https://ftcsim.org/" target="_blank" rel="noopener">FTCSIM — browser-based robotics learning</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub — team repositories and open-source code</a></li>
+      </ul>
+    </section>
+
+    <section class="panel" id="panel-games" role="tabpanel" aria-labelledby="tab-games" data-panel="games" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">GAMES</p>
+        <h1>Play something made by the team.</h1>
+      </div>
+      <article class="game-feature">
+        <div>
+          <p class="eyebrow">FEATURED GAME</p>
+          <h2>The Valley of Glowing Brine</h2>
+          <p>A browser game from the Glowing Brine Forge project. Keyboard, mouse, and touch controls are included; Kano sensor support may require a compatible browser.</p>
+          <a class="button" href="games/valley-of-glowing-brine/index.html">Play the game</a>
+        </div>
+        <img class="game-emblem" src="assets/emblem-cream-for-dark-backgrounds.svg" alt="">
+      </article>
+      <article class="card grid-card">
+        <h2>Rookie Robot Bootcamp V2</h2>
+        <p>A training game for new team members, with lessons on building, wiring and driving. Works on a computer or phone.</p>
+        <a class="button" href="https://drif-35572.github.io/rookie-robot-bootcamp/BootcampV2/" target="_blank" rel="noopener">Play Bootcamp V2</a>
+      </article>
+      <div class="card grid-card">
+        <h2>More games coming soon</h2>
+        <p>This space is ready for additional team games and project links.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-contact" role="tabpanel" aria-labelledby="tab-contact" data-panel="contact" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">CONTACT US</p>
+        <h1>Get in touch with Team 35572.</h1>
+      </div>
+      <article class="card">
+        <h2>Email the team</h2>
+        <p>Questions about the team, games, sponsorship, or open-source projects?</p>
+        <a class="button" href="mailto:ftc35572@gmail.com">ftc35572@gmail.com</a>
+      </article>
+      <p class="note">Contact details: this mock has no contact form or backend.</p>
+    </section>
+
+    <section class="panel" id="panel-sponsors" role="tabpanel" aria-labelledby="tab-sponsors" data-panel="sponsors" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">SPONSORS</p>
+        <h1>Supported by our community.</h1>
+      </div>
+      <div class="sponsor-grid">
+        <div class="sponsor-card">Sponsor logo</div>
+        <div class="sponsor-card">Sponsor logo</div>
+        <div class="sponsor-card">Sponsor logo</div>
+      </div>
+      <article class="card grid-card">
+        <h2>Become a sponsor</h2>
+        <p>Placeholder sponsor information and contact details can be added here.</p>
+        <a class="button secondary dark-button" href="mailto:ftc35572@gmail.com">Contact the team</a>
+      </article>
+      <p class="note">Mock content: sponsor names, logos, and links must be approved before use.</p>
+    </section>
+
+    <section class="panel" id="panel-open-source" role="tabpanel" aria-labelledby="tab-open-source" data-panel="open-source" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">OPEN SOURCE LIBRARY</p>
+        <h1>Code and resources to explore.</h1>
+      </div>
+      <ul class="link-list">
+        <li><a href="https://github.com/" target="_blank" rel="noopener">Team repositories — add your GitHub links here</a></li>
+        <li><a href="https://www.thebluealliance.com/" target="_blank" rel="noopener">The Blue Alliance — open-source FIRST scouting platform</a></li>
+        <li><a href="https://www.firstinspires.org/resources/library" target="_blank" rel="noopener">FIRST Resource Library — official game and season resources</a></li>
+      </ul>
+      <p class="note">Mock content: add repository names, descriptions, licenses, and maintainer credits for each open-source project.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Glowing Brine Forge · Team 35572</strong></p>
+    <p>FIRST Tech Challenge · Team 35572</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
