@@ -29,4 +29,4 @@ Open `index.html` in a browser. Each tab is a section of the same page.
 
 ## Contact
 
-ftc35572@gmail.com
+The Contact Us tab embeds a Google Form for messages to the team.
